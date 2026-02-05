@@ -1,0 +1,103 @@
+/* General Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #6a85b6, #bac8e0);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 500px;
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+/* Headings */
+h1, h2, h3 {
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.3s;
+}
+
+input:focus, textarea:focus {
+  border-color: #3a7bd5;
+  box-shadow: 0 0 8px rgba(58, 123, 213, 0.3);
+}
+
+/* Buttons */
+button {
+  width: 100%;
+  background: linear-gradient(135deg, #3a7bd5, #5a97d8);
+  border: none;
+  padding: 12px;
+  color: white;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-top: 10px;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #5a97d8, #3a7bd5);
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(58, 123, 213, 0.4);
+}
+
+/* Wallet Connection Status */
+#walletStatus {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 20px;
+}
+
+/* Unique ID Display */
+#recordId {
+  font-weight: bold;
+  color: #1e3a8a;
+  margin-top: 10px;
+}
+
+/* Retrieved Data */
+#ehrData {
+  font-size: 16px;
+  background: #f0f4f8;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  word-wrap: break-word;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .container {
+      width: 95%;
+  }
+}

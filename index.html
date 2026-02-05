@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EHR Management</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/5.7.0/ethers.umd.min.js"></script>
+    <script defer src="index.js"></script>
+</head>
+<body>
+    <div class="container">
+        <h1>EHR Management System</h1>
+        
+        <button onclick="connectWallet()">Connect Wallet</button>
+        <p id="walletStatus">Not Connected</p>
+
+        <h2>Register EHR Record</h2>
+        <input type="text" id="name" placeholder="Enter Name">
+        <input type="number" id="age" placeholder="Enter Age">
+        <textarea id="medicalRecord" placeholder="Enter Medical Records"></textarea>
+        <button onclick="setEHR()">Save EHR</button>
+        <p id="recordId"></p>
+
+        <h2>Retrieve EHR Record</h2>
+        <input type="text" id="searchId" placeholder="Enter Unique ID">
+        <button onclick="getEHR()">Get Record</button>
+
+        <h3>Retrieved Record:</h3>
+        <p id="ehrData"></p>
+    </div>
+</body>
+</html>
